@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - Mengapa?</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;900&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <style>
+        .work-detail-content img {
+            width: 100%;
+            height: auto;
+            border-radius: 6px; 
+            margin: 30px 0; 
+        }
+        .work-detail-content .work-meta {
+            margin: 25px 0; 
+        }
+        .work-detail-content h3 {
+             margin-top: 20px; 
+        }
+
+        main {
+            padding-top: 30px;
+            padding-bottom: 30px;
+        }
+    </style>
+</head>
+<body>
+    
+    <header>
+        <div class="container">
+            <button class="hamburger-menu" id="hamburger-btn" aria-label="Toggle menu">
+                &#9776; </button>
+            
+            <nav class="navbar" id="navbar-menu">
+                <ul class="menu">
+                    <li><a href="index.html">Home</a></li> 
+                    <li><a href="blog.html">Blog</a></li>
+                    
+                    <li class="current-page"><a href="#">Works</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <div class="container work-detail-content"> 
+            
+            <h1>Mengapa kita sering merasakan kaki keram bahkan perut juga ikut keram ketika lari?</h1>
+            
+            <div class="work-meta">
+                <span class="year">2025</span>
+                <span class="category">Running, Olahraga</span>
+            </div>
+
+            <p>Tidak asing mendengar kalimat tersebut, itu terjadi karena beberapa faktor, bisa jadi karena kurangnya pemanasan sebelum lari, kecepatan lari yang di luar batas kemampuan kita, ataupun baru pertama kali lari.</p>
+
+            <img src="z.running,1.avif" alt="Running">
+
+            
+            <h3>Menurut Chat-GPT</h3>
+
+            <p>Kaki dan perut sering mengalami kram saat berlari karena beberapa faktor, seperti kurangnya pemanasan, dehidrasi, kekurangan elektrolit, kelelahan otot, serta pola pernapasan yang tidak teratur atau makan terlalu dekat sebelum berlari. Untuk mencegahnya, penting melakukan pemanasan terlebih dahulu, menjaga asupan cairan dan elektrolit, mengatur pernapasan dengan baik, menghindari makan berat sebelum berlari, serta rutin melatih kekuatan otot kaki dan perut.</p>
+
+            <img src="z.running.3.jpg" alt="Running">
+            
+            <img src="z.running.2.jpg" alt="Running">
+
+        </div>
+    </main>
+
+    <footer class="main-footer">
+        <div class="footer-media">
+            <a href="https://www.facebook.com/share/1CtRv8qNGq/" target="_blank"><i class="fab fa-facebook-square"></i></a>
+            <a href="https://www.instagram.com/alifavicenaalfitrah?igsh=NnIxcHFneXFiaWJu" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="https://www.linkedin.com/in/alif-avicena-alfitrah-a40903372?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank"><i class="fab fa-linkedin"></i></a> 
+        </div>
+        <p>Copyright &copy;2025 Alif Avicena Alfitrah</p>
+    </footer>
+
+
+    <script>
+        const hamburgerBtn = document.getElementById('hamburger-btn');
+        const navbarMenu = document.getElementById('navbar-menu');
+
+        hamburgerBtn.addEventListener('click', function() {
+            this.classList.toggle('active');
+            navbarMenu.classList.toggle('active');
+        });
+    </script>
+
+</body>
+</html>

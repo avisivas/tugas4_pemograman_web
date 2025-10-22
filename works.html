@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Works</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <button class="hamburger-menu" aria-label="Toggle menu">
+                &#9776; </button>
+
+            <nav class="navbar">
+                <ul class="menu">
+                    <li><a href="index.html">Home</a></li> 
+                    <li><a href="blog.html">Blog</a></li>
+                    
+                    <li class="current-page"><a href="#">Works</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="featured-works">
+            <div class="container">
+                <h1>Works</h1>
+
+                <div class="works-list">
+
+                    <div class="work-card">
+                        <img src="z.sistem.kasir.jpg" alt="Sistem Kasir">
+                    <div class="work-info">
+                        <h3>Sistem Kasir Gym Iron Core</h3>
+                        <div class="work-meta">
+                            <span class="year">2025</span>
+                            <span class="category">Web App</span>
+                        </div>
+                        <p>Website kasir yang dikembangkan menggunakan HTML, CSS, dan JavaScript dengan fitur CRUD siswa, notifikasi otomatis...</p>
+                    </div>
+                    </div>
+
+                    <div class="work-card">
+                        <img src="z.sistem.kuliner.png" alt="Kuliner Tradisional">
+                    <div class="work-info">
+                        <h3>Website Kuliner Tradisional Kota Tegal</h3>
+                        <div class="work-meta">
+                            <span class="year">2025</span>
+                            <span class="category">Front-End</span>
+                        </div>
+                        <p>Website ini di rancang untuk memudahkan warga Kota Tegal dan sekitarnya untuk mencari, mengetahui, dan memahami Kuliner Tradisional yang ada di Kota Tegal dan sekitarnya.</p>
+                    </div>
+                    </div>
+
+                    <div class="work-card">
+                        <img src="z.sistem.karyawan.png" alt="Sistem Karyawan">
+                    <div class="work-info">
+                        <h3>Sistem Penjadwalan Karyawan Kerja di Cafe Serayu Slawi</h3>
+                        <div class="work-meta">
+                            <span class="year">2025</span>
+                            <span class="category">UI/UX Design</span>
+                        </div>
+                        <p>Ini adalah sistem yang saya buat untuk penjadwalan karyawan kerja di cafe serayu slawi, sistem ini bertujuan untuk memudahkan seluruh pihak baik dari manajemen maupun karyawan cafe serayu slawi.</p>
+                    </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="footer-media">
+            <a href="https://www.facebook.com/share/1CtRv8qNGq/" target="_blank"><i class="fab fa-facebook-square"></i></a>
+            <a href="https://www.instagram.com/alifavicenaalfitrah?igsh=NnIxcHFneXFiaWJu" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="https://www.linkedin.com/in/alif-avicena-alfitrah-a40903372?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank"><i class="fab fa-linkedin"></i></a> 
+        </div>
+        <p>Copyright &copy; 2025 Alif Avicena Alfitrah</p>
+    </footer>
+
+
+    <script>
+        const hamburger = document.querySelector('.hamburger-menu');
+        const navbar = document.querySelector('.navbar');
+
+        hamburger.addEventListener('click', () => {
+            hamburger.classList.toggle('active');
+            navbar.classList.toggle('active');
+        });
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog</title>
+    
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <button class="hamburger-menu" aria-label="Toggle menu" aria-expanded="false">
+                &#9776; 
+            </button>
+            
+            <nav class="navbar">
+                <ul class="menu">
+                    
+                    <li><a href="index.html">Home</a></li> 
+                    <li class="current-page"><a href="#">Blog</a></li>
+                    
+                    <li><a href="works.html">Works</a></li>
+                    <li><a href="#">Contact</a></li>
+
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="featured-works">
+            <div class="container">
+                
+                <h1 style="margin-bottom: 50px;">Blog</h1>
+
+                <div class="works-list">
+
+                    <article class="work-card" style="display: block; grid-template-columns: none;">
+                        <a href="single-blog.html" class=""><h3>Mengapa kita sering merasakan kaki keram bahkan perut juga ikut keram ketika lari?</h3></a>
+                        
+                        <div class="card-meta" style="margin-bottom: 15px; margin-top: 10px;">
+                            <span>22 Oktober 2025</span>
+                            <span class="divider">|</span>
+                            <span>Running, Pengetahuan</span>
+                        </div>
+                        <a href="single-blog.html" class=""><p>Tidak asing mendengar kalimat tersebut, itu terjadi karena beberapa faktor, bisa jadi karena kurangnya pemanasan sebelum lari, kecepatan lari yang di luar batas kemampuan kita, ataupun baru pertama kali lari. </p></a>
+                    </article>
+
+                    <article class="work-card" style="display: block; grid-template-columns: none;">
+                        <a href="single-blog.html" class=""><h3>Bagaimana agar tidak terjadi hal-hal seperti di atas?</h3></a>
+                        <div class="card-meta" style="margin-bottom: 15px; margin-top: 10px;">
+                            <span>22 Oktober 2025</span>
+                            <span class="divider">|</span>
+                            <span>Running, Pengetahuan</span>
+                        </div>
+                        <p>Pertama, minimal pemanasan selama 10-15 menit. Kedua, Larilah dengan sesuai kemampuan anda. Ketiga, Jika masih awal-awal lari, biasakan lari dengan lari simple "Easy-run" karna itu berpengaruh untuk meningkatkan kekuatan tubuh anda.</p>
+                    </article>
+
+                    <article class="work-card" style="display: block; grid-template-columns: none;">
+                        <a href="single-blog.html" class=""><h3>Mengapa kita sering ngos-ngoosan ketika lari? padahal baru lari sebentar,bahkan jaraknya pun belum jauh?</h3></a>
+                        <div class="card-meta" style="margin-bottom: 15px; margin-top: 10px;">
+                            <span>22 Oktober 2025</span>
+                            <span class="divider">|</span>
+                            <span>Running, Pengetahuan</span>
+                        </div>
+                        <p>Itu di sebabkan karena kurangnya udara segar, utamakan lari di lingkungan yang asri, tidak di rekomendasikan lari di pinggir jalan. Namun tak lupa dari hal itu, Kecepatan dan Kebiasaan juga menjadi faktor penting, biasakan dulu aja lari dan dengan kecepatan yang santai saja.</p>
+                    </article>
+
+                    <article class="work-card" style="display: block; grid-template-columns: none;">
+                        <a href="single-blog.html" class=""><h3>Apakah ada metode pernafasan lari?</h3></a>
+                        <div class="card-meta" style="margin-bottom: 15px; margin-top: 10px;">
+                            <span>22 Oktober 2025</span>
+                            <span class="divider">|</span>
+                            <span>Running, Pengetahuan</span>
+                        </div>
+                        <p>Tentu saja, metode yang biasanya saya lakukan yaitu setiap 2 kali langkan 1 kali nafas dan lakukan itu secara berulang.</p>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="footer-media">
+            <a href="https://www.facebook.com/share/1CtRv8qNGq/" target="_blank"><i class="fab fa-facebook-square"></i></a>
+            <a href="https://www.instagram.com/alifavicenaalfitrah?igsh=NnIxcHFneXFiaWJu" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="https://www.linkedin.com/in/alif-avicena-alfitrah-a40903372?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank"><i class="fab fa-linkedin"></i></a> 
+        </div>
+        <p>Copyright &copy;2025 Alif Avicena Alfitrah</p>
+    </footer>
+
+    <script>
+        const hamburger = document.querySelector('.hamburger-menu');
+        const navbar = document.querySelector('.navbar');
+
+        hamburger.addEventListener('click', () => {
+            navbar.classList.toggle('active');
+            hamburger.classList.toggle('active');
+
+            const isExpanded = hamburger.getAttribute('aria-expanded') === 'true';
+            hamburger.setAttribute('aria-expanded', !isExpanded);
+        });
+    </script>
+
+</body>
+</html>

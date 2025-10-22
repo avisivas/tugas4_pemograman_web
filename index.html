@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Avicena - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+    
+    <header>
+        <div class="container">
+            <nav class="navbar" id="mobile-nav">
+                <ul class="menu">
+                    <li class="current-page"><a href="#">Home</a></li> 
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="works.html">Works</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <button class="hamburger-menu" id="hamburger-btn" aria-label="Buka menu">☰</button>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="hero-section container">
+            <div class="hero-text">
+                <h1>Halo Saya Avicena,<br>Web Developer & Informatics Student</h1>
+                <p>Saya adalah mahasiswa Teknik Informatika Universitas Harkat Negeri yang ahli dalam pengembangan website. Selain itu, Saya juga ahli dalam pembuatan Desain Grafis. Di samping itu, Saya juga Hobi Berolahraga, terutama Running dan Hikking.</p>
+                <a href="#" class="btn-resume">Download Resume</a>
+            </div>
+            <div class="hero-image">
+                <img src="z.profile.jpg" alt="Foto Avicena">
+            </div>
+        </section>
+
+        <section class="recent-posts">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Recent posts</h2>
+                    <a href="#">View all</a>
+                </div>
+                <div class="posts-grid">
+                    <div class="post-card">
+                        <h3>Tips Lari 5 KM Dengan Pace 4 Untuk Pemula</h3>
+                        <div class="card-meta">
+                            <span>22 Oktober 2025</span>
+                            <span class="divider">|</span>
+                            <span>Running, Olahraga</span>
+                        </div>
+                        <p>Artikel ini membahas metode lari 5 km dengan durasi selama 20 menit untuk para pemula.</p>
+                    </div>
+                    <div class="post-card">
+                        <h3>Tips Longrun 20 KM Tanpa Jalan Kaki</h3>
+                        <div class="card-meta">
+                            <span>22 Oktober 2025</span>
+                            <span class="divider">|</span>
+                            <span>Longrun, Olahraga</span>
+                        </div>
+                        <p>Di sarankan jika anda ingin longrun itu harus terbiasa Easy-run setiap hari. Atau boleh longrun, asal sakit hati hehe.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="featured-works container">
+            <div class="section-header">
+                <h2>Featured works</h2>
+            </div>
+            <div class="works-list">
+                <div class="work-card">
+                    <img src="z.sistem.kasir.jpg" alt="Sistem Kasir">
+                    <div class="work-info">
+                        <h3>Sistem Kasir Gym Iron Core</h3>
+                        <div class="work-meta">
+                            <span class="year">2025</span>
+                            <span class="category">Web App</span>
+                        </div>
+                        <p>Website kasir yang dikembangkan menggunakan HTML, CSS, dan JavaScript dengan fitur CRUD siswa, notifikasi otomatis...</p>
+                    </div>
+                </div>
+                <div class="work-card">
+                    <img src="z.sistem.kuliner.png" alt="Kuliner Tradisional">
+                    <div class="work-info">
+                        <h3>Website Kuliner Tradisional Kota Tegal</h3>
+                        <div class="work-meta">
+                            <span class="year">2025</span>
+                            <span class="category">Front-End</span>
+                        </div>
+                        <p>Website ini di rancang untuk memudahkan warga Kota Tegal dan sekitarnya untuk mencari, mengetahui, dan memahami Kuliner Tradisional yang ada di Kota Tegal dan sekitarnya.</p>
+                    </div>
+                </div>
+                <div class="work-card">
+                    <img src="z.sistem.karyawan.png" alt="Sistem Karyawan">
+                    <div class="work-info">
+                        <h3>Sistem Penjadwalan Karyawan Kerja di Cafe Serayu Slawi</h3>
+                        <div class="work-meta">
+                            <span class="year">2025</span>
+                            <span class="category">UI/UX Design</span>
+                        </div>
+                        <p>Ini adalah sistem yang saya buat untuk penjadwalan karyawan kerja di cafe serayu slawi, sistem ini bertujuan untuk memudahkan seluruh pihak baik dari manajemen maupun karyawan cafe serayu slawi.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="footer-media">
+            <a href="https://www.facebook.com/share/1CtRv8qNGq/" target="_blank"><i class="fab fa-facebook-square"></i></a>
+            <a href="https://www.instagram.com/alifavicenaalfitrah?igsh=NnIxcHFneXFiaWJu" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="https://www.linkedin.com/in/alif-avicena-alfitrah-a40903372?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank"><i class="fab fa-linkedin"></i></a> 
+        </div>
+        <p>Copyright &copy;2025 Alif Avicena Alfitrah</p>
+    </footer>
+
+    <script>
+        const hamburgerBtn = document.getElementById('hamburger-btn');
+        const mobileNav = document.getElementById('mobile-nav');
+
+        hamburgerBtn.addEventListener('click', () => {
+            mobileNav.classList.toggle('active');
+            hamburgerBtn.classList.toggle('active');
+        });
+    </script>
+
+</body>
+</html>
